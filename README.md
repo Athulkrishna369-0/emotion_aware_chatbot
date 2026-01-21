@@ -1,1 +1,5 @@
-# emotion_aware_chatbot
+## 🧠 Model Training
+Train the emotion detection model using:
+
+```bash
+python trainmodel.py
